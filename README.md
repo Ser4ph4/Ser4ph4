@@ -33,21 +33,21 @@ Currently diving deep into cloud-native technologies, container orchestration, a
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                3341 commits        ████████████░░░░░░░░░░░░░   49.05 % 
-🌆 Daytime                1706 commits        ██████░░░░░░░░░░░░░░░░░░░   25.04 % 
-🌃 Evening                1332 commits        █████░░░░░░░░░░░░░░░░░░░░   19.55 % 
-🌙 Night                  433 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   06.36 % 
+🌞 Morning                3341 commits        ████████████░░░░░░░░░░░░░   49.02 % 
+🌆 Daytime                1706 commits        ██████░░░░░░░░░░░░░░░░░░░   25.03 % 
+🌃 Evening                1335 commits        █████░░░░░░░░░░░░░░░░░░░░   19.59 % 
+🌙 Night                  433 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   06.35 % 
 ```
 📅 **I'm Most Productive on Thursday** 
 
 ```text
-Monday                   833 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.23 % 
-Tuesday                  831 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.20 % 
-Wednesday                1028 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.09 % 
-Thursday                 1092 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.03 % 
+Monday                   836 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.27 % 
+Tuesday                  831 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.19 % 
+Wednesday                1028 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.08 % 
+Thursday                 1092 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.02 % 
 Friday                   1005 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.75 % 
-Saturday                 963 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.14 % 
-Sunday                   1060 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.56 % 
+Saturday                 963 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.13 % 
+Sunday                   1060 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.55 % 
 ```
 
 
@@ -57,16 +57,16 @@ Sunday                   1060 commits        ████░░░░░░░�
 🕑︎ Time Zone: America/Sao_Paulo
 
 💬 Programming Languages: 
-No Activity Tracked This Week
+CSS                      47 mins             █████████████████████████   100.00 % 
 
 🔥 Editors: 
-No Activity Tracked This Week
+Sublime Text             47 mins             █████████████████████████   100.00 % 
 
 🐱‍💻 Projects: 
-No Activity Tracked This Week
+chrome                   47 mins             █████████████████████████   100.00 % 
 
 💻 Operating System: 
-No Activity Tracked This Week
+Linux                    47 mins             █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -92,7 +92,7 @@ Shell                    1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/Ser4ph4/Ser4ph4/main/assets/bar_graph.png)
 
 
- Last Updated on 30/11/2026 00:36:11 UTC
+ Last Updated on 01/12/2026 08:39:40 UTC
 <!--END_SECTION:waka-->
 **"Building the future, one commit at a time"** 🚀
 </div>
