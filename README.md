@@ -33,21 +33,21 @@ Currently diving deep into cloud-native technologies, container orchestration, a
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                3341 commits        ████████████░░░░░░░░░░░░░   49.02 % 
-🌆 Daytime                1706 commits        ██████░░░░░░░░░░░░░░░░░░░   25.03 % 
-🌃 Evening                1335 commits        █████░░░░░░░░░░░░░░░░░░░░   19.59 % 
-🌙 Night                  433 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   06.35 % 
+🌞 Morning                3382 commits        ████████████░░░░░░░░░░░░░   49.31 % 
+🌆 Daytime                1709 commits        ██████░░░░░░░░░░░░░░░░░░░   24.92 % 
+🌃 Evening                1335 commits        █████░░░░░░░░░░░░░░░░░░░░   19.46 % 
+🌙 Night                  433 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   06.31 % 
 ```
 📅 **I'm Most Productive on Thursday** 
 
 ```text
-Monday                   836 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.27 % 
-Tuesday                  831 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.19 % 
-Wednesday                1028 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.08 % 
-Thursday                 1092 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.02 % 
-Friday                   1005 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.75 % 
-Saturday                 963 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.13 % 
-Sunday                   1060 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.55 % 
+Monday                   836 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.19 % 
+Tuesday                  873 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.73 % 
+Wednesday                1029 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.00 % 
+Thursday                 1093 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.94 % 
+Friday                   1005 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.65 % 
+Saturday                 963 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.04 % 
+Sunday                   1060 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.45 % 
 ```
 
 
@@ -60,7 +60,8 @@ Sunday                   1060 commits        ████░░░░░░░�
 CSS                      47 mins             █████████████████████████   100.00 % 
 
 🔥 Editors: 
-Sublime Text             47 mins             █████████████████████████   100.00 % 
+Sublime Text             47 mins             █████████████████████████   99.61 % 
+VS Code                  0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.39 % 
 
 🐱‍💻 Projects: 
 chrome                   47 mins             █████████████████████████   100.00 % 
@@ -92,7 +93,7 @@ Shell                    1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/Ser4ph4/Ser4ph4/main/assets/bar_graph.png)
 
 
- Last Updated on 01/12/2026 08:39:40 UTC
+ Last Updated on 03/12/2026 19:48:29 UTC
 <!--END_SECTION:waka-->
 **"Building the future, one commit at a time"** 🚀
 </div>
