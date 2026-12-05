@@ -57,17 +57,19 @@ Sunday                   1060 commits        ████░░░░░░░�
 🕑︎ Time Zone: America/Sao_Paulo
 
 💬 Programming Languages: 
-CSS                      47 mins             █████████████████████████   100.00 % 
+CSS                      47 mins             ██████████████████████░░░   86.17 % 
+Text                     7 mins              ███░░░░░░░░░░░░░░░░░░░░░░   13.83 % 
 
 🔥 Editors: 
-Sublime Text             47 mins             █████████████████████████   99.61 % 
-VS Code                  0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.39 % 
+Sublime Text             55 mins             █████████████████████████   99.66 % 
+VS Code                  0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.34 % 
 
 🐱‍💻 Projects: 
-chrome                   47 mins             █████████████████████████   100.00 % 
+chrome                   47 mins             ██████████████████████░░░   86.17 % 
+Unknown Project          7 mins              ███░░░░░░░░░░░░░░░░░░░░░░   13.83 % 
 
 💻 Operating System: 
-Linux                    47 mins             █████████████████████████   100.00 % 
+Linux                    55 mins             █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -93,7 +95,7 @@ Shell                    1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/Ser4ph4/Ser4ph4/main/assets/bar_graph.png)
 
 
- Last Updated on 03/12/2026 19:48:29 UTC
+ Last Updated on 05/12/2026 01:09:20 UTC
 <!--END_SECTION:waka-->
 **"Building the future, one commit at a time"** 🚀
 </div>
