@@ -57,19 +57,22 @@ Sunday                   1060 commits        ████░░░░░░░�
 🕑︎ Time Zone: America/Sao_Paulo
 
 💬 Programming Languages: 
-CSS                      47 mins             ██████████████████████░░░   86.17 % 
-Text                     7 mins              ███░░░░░░░░░░░░░░░░░░░░░░   13.83 % 
+CSS                      47 mins             ██████████░░░░░░░░░░░░░░░   40.03 % 
+Bash                     21 mins             ████░░░░░░░░░░░░░░░░░░░░░   17.89 % 
+Other                    18 mins             ████░░░░░░░░░░░░░░░░░░░░░   15.33 % 
+YAML                     11 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.64 % 
+Python                   8 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   07.02 % 
 
 🔥 Editors: 
-Sublime Text             55 mins             █████████████████████████   99.66 % 
-VS Code                  0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.34 % 
+Sublime Text             1 hr                █████████████░░░░░░░░░░░░   50.24 % 
+VS Code                  59 mins             ████████████░░░░░░░░░░░░░   49.76 % 
 
 🐱‍💻 Projects: 
-chrome                   47 mins             ██████████████████████░░░   86.17 % 
-Unknown Project          7 mins              ███░░░░░░░░░░░░░░░░░░░░░░   13.83 % 
+Unknown Project          1 hr 11 mins        ███████████████░░░░░░░░░░   59.97 % 
+chrome                   47 mins             ██████████░░░░░░░░░░░░░░░   40.03 % 
 
 💻 Operating System: 
-Linux                    55 mins             █████████████████████████   100.00 % 
+Linux                    1 hr 59 mins        █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -95,7 +98,7 @@ Shell                    1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/Ser4ph4/Ser4ph4/main/assets/bar_graph.png)
 
 
- Last Updated on 06/12/2026 00:22:20 UTC
+ Last Updated on 07/12/2026 00:28:26 UTC
 <!--END_SECTION:waka-->
 **"Building the future, one commit at a time"** 🚀
 </div>
