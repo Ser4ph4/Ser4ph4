@@ -57,25 +57,25 @@ Sunday                   1100 commits        ████░░░░░░░�
 🕑︎ Time Zone: America/Sao_Paulo
 
 💬 Programming Languages: 
-JavaScript               1 hr 29 mins        ████████░░░░░░░░░░░░░░░░░   30.58 % 
-CSS                      59 mins             █████░░░░░░░░░░░░░░░░░░░░   20.34 % 
-Bash                     58 mins             █████░░░░░░░░░░░░░░░░░░░░   20.18 % 
-Other                    44 mins             ████░░░░░░░░░░░░░░░░░░░░░   15.42 % 
-Python                   21 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.22 % 
+JavaScript               1 hr 28 mins        ███████░░░░░░░░░░░░░░░░░░   28.57 % 
+CSS                      1 hr 9 mins         ██████░░░░░░░░░░░░░░░░░░░   22.48 % 
+Other                    57 mins             █████░░░░░░░░░░░░░░░░░░░░   18.64 % 
+Bash                     42 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.56 % 
+Python                   21 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.77 % 
 
 🔥 Editors: 
-VS Code                  3 hrs 57 mins       ████████████████████░░░░░   81.56 % 
-Sublime Text             53 mins             █████░░░░░░░░░░░░░░░░░░░░   18.44 % 
+VS Code                  4 hrs 30 mins       ██████████████████████░░░   87.01 % 
+Sublime Text             40 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.99 % 
 
 🐱‍💻 Projects: 
-Unknown Project          3 hrs 11 mins       ████████████████░░░░░░░░░   65.82 % 
-chrome                   1 hr 22 mins        ███████░░░░░░░░░░░░░░░░░░   28.25 % 
-luci-app-vnstat-text     15 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.48 % 
-root                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.25 % 
-NemiK                    0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.20 % 
+Unknown Project          3 hrs 48 mins       ██████████████████░░░░░░░   73.61 % 
+chrome                   1 hr 4 mins         █████░░░░░░░░░░░░░░░░░░░░   20.87 % 
+luci-app-vnstat-text     15 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.05 % 
+root                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.23 % 
+NemiK                    0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.18 % 
 
 💻 Operating System: 
-Linux                    4 hrs 51 mins       █████████████████████████   100.00 % 
+Linux                    5 hrs 10 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -101,7 +101,7 @@ Shell                    1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/Ser4ph4/Ser4ph4/main/assets/bar_graph.png)
 
 
- Last Updated on 15/12/2026 14:16:57 UTC
+ Last Updated on 16/12/2026 08:47:01 UTC
 <!--END_SECTION:waka-->
 **"Building the future, one commit at a time"** 🚀
 </div>
