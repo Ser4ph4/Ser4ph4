@@ -57,25 +57,25 @@ Sunday                   1100 commits        ████░░░░░░░�
 🕑︎ Time Zone: America/Sao_Paulo
 
 💬 Programming Languages: 
-JavaScript               1 hr 28 mins        ████████░░░░░░░░░░░░░░░░░   33.02 % 
-Other                    57 mins             █████░░░░░░░░░░░░░░░░░░░░   21.54 % 
-Bash                     42 mins             ████░░░░░░░░░░░░░░░░░░░░░   15.67 % 
-CSS                      28 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.42 % 
-Python                   21 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.82 % 
+JavaScript               1 hr 13 mins        █████████░░░░░░░░░░░░░░░░   35.00 % 
+Bash                     41 mins             █████░░░░░░░░░░░░░░░░░░░░   19.92 % 
+Other                    34 mins             ████░░░░░░░░░░░░░░░░░░░░░   16.68 % 
+CSS                      28 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.40 % 
+Text                     18 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.71 % 
 
 🔥 Editors: 
-VS Code                  3 hrs 53 mins       ██████████████████████░░░   86.82 % 
-Sublime Text             35 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.18 % 
+VS Code                  2 hrs 53 mins       █████████████████████░░░░   83.08 % 
+Sublime Text             35 mins             ████░░░░░░░░░░░░░░░░░░░░░   16.92 % 
 
 🐱‍💻 Projects: 
-Unknown Project          3 hrs 48 mins       █████████████████████░░░░   85.06 % 
-chrome                   23 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.57 % 
-luci-app-vnstat-text     15 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.84 % 
-root                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.27 % 
-NemiK                    0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.21 % 
+Unknown Project          3 hrs 27 mins       █████████████████████████   99.25 % 
+root                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.35 % 
+NemiK                    0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.27 % 
+vnstat-overview          0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.07 % 
+luci-app-vnstat-text     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.06 % 
 
 💻 Operating System: 
-Linux                    4 hrs 29 mins       █████████████████████████   100.00 % 
+Linux                    3 hrs 29 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -101,7 +101,7 @@ Shell                    1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/Ser4ph4/Ser4ph4/main/assets/bar_graph.png)
 
 
- Last Updated on 17/12/2026 22:21:47 UTC
+ Last Updated on 18/12/2026 22:17:16 UTC
 <!--END_SECTION:waka-->
 **"Building the future, one commit at a time"** 🚀
 </div>
