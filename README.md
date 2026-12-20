@@ -57,25 +57,24 @@ Sunday                   1100 commits        ████░░░░░░░�
 🕑︎ Time Zone: America/Sao_Paulo
 
 💬 Programming Languages: 
-JavaScript               1 hr 13 mins        █████████░░░░░░░░░░░░░░░░   34.91 % 
-Bash                     41 mins             █████░░░░░░░░░░░░░░░░░░░░   19.87 % 
-Other                    35 mins             ████░░░░░░░░░░░░░░░░░░░░░   16.89 % 
-CSS                      28 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.36 % 
-Text                     18 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.69 % 
+JavaScript               1 hr 13 mins        █████████░░░░░░░░░░░░░░░░   34.57 % 
+Bash                     41 mins             █████░░░░░░░░░░░░░░░░░░░░   19.71 % 
+Other                    37 mins             ████░░░░░░░░░░░░░░░░░░░░░   17.57 % 
+CSS                      28 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.26 % 
+Text                     18 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.62 % 
 
 🔥 Editors: 
-VS Code                  2 hrs 54 mins       █████████████████████░░░░   83.12 % 
-Sublime Text             35 mins             ████░░░░░░░░░░░░░░░░░░░░░   16.88 % 
+VS Code                  2 hrs 55 mins       █████████████████████░░░░   83.20 % 
+Sublime Text             35 mins             ████░░░░░░░░░░░░░░░░░░░░░   16.80 % 
 
 🐱‍💻 Projects: 
-Unknown Project          3 hrs 28 mins       █████████████████████████   99.26 % 
-root                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.35 % 
+Unknown Project          3 hrs 30 mins       █████████████████████████   99.32 % 
+root                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.34 % 
 NemiK                    0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.27 % 
 vnstat-overview          0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.07 % 
-luci-app-vnstat-text     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.06 % 
 
 💻 Operating System: 
-Linux                    3 hrs 29 mins       █████████████████████████   100.00 % 
+Linux                    3 hrs 31 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -101,7 +100,7 @@ Shell                    1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/Ser4ph4/Ser4ph4/main/assets/bar_graph.png)
 
 
- Last Updated on 19/12/2026 21:34:03 UTC
+ Last Updated on 20/12/2026 21:51:19 UTC
 <!--END_SECTION:waka-->
 **"Building the future, one commit at a time"** 🚀
 </div>
