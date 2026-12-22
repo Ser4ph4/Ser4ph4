@@ -33,21 +33,21 @@ Currently diving deep into cloud-native technologies, container orchestration, a
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                3543 commits        █████████████░░░░░░░░░░░░   50.34 % 
-🌆 Daytime                1716 commits        ██████░░░░░░░░░░░░░░░░░░░   24.38 % 
-🌃 Evening                1346 commits        █████░░░░░░░░░░░░░░░░░░░░   19.12 % 
-🌙 Night                  433 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   06.15 % 
+🌞 Morning                3583 commits        █████████████░░░░░░░░░░░░   50.61 % 
+🌆 Daytime                1717 commits        ██████░░░░░░░░░░░░░░░░░░░   24.25 % 
+🌃 Evening                1347 commits        █████░░░░░░░░░░░░░░░░░░░░   19.03 % 
+🌙 Night                  433 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   06.12 % 
 ```
 📅 **I'm Most Productive on Thursday** 
 
 ```text
-Monday                   844 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.99 % 
-Tuesday                  879 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.49 % 
-Wednesday                1070 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.20 % 
-Thursday                 1136 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.14 % 
-Friday                   1005 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.28 % 
-Saturday                 1004 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.27 % 
-Sunday                   1100 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.63 % 
+Monday                   886 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.51 % 
+Tuesday                  879 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.42 % 
+Wednesday                1070 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.11 % 
+Thursday                 1136 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.05 % 
+Friday                   1005 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.19 % 
+Saturday                 1004 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.18 % 
+Sunday                   1100 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.54 % 
 ```
 
 
@@ -57,24 +57,23 @@ Sunday                   1100 commits        ████░░░░░░░�
 🕑︎ Time Zone: America/Sao_Paulo
 
 💬 Programming Languages: 
-JavaScript               1 hr 13 mins        █████████░░░░░░░░░░░░░░░░   34.57 % 
-Bash                     41 mins             █████░░░░░░░░░░░░░░░░░░░░   19.71 % 
-Other                    37 mins             ████░░░░░░░░░░░░░░░░░░░░░   17.57 % 
-CSS                      28 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.26 % 
-Text                     18 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.62 % 
+JavaScript               1 hr 7 mins         ██████████████░░░░░░░░░░░   54.45 % 
+CSS                      28 mins             ██████░░░░░░░░░░░░░░░░░░░   22.50 % 
+Other                    15 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.26 % 
+PHP                      8 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   06.97 % 
+YAML                     4 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.37 % 
 
 🔥 Editors: 
-VS Code                  2 hrs 55 mins       █████████████████████░░░░   83.20 % 
-Sublime Text             35 mins             ████░░░░░░░░░░░░░░░░░░░░░   16.80 % 
+VS Code                  2 hrs               ████████████████████████░   96.63 % 
+Sublime Text             4 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.37 % 
 
 🐱‍💻 Projects: 
-Unknown Project          3 hrs 30 mins       █████████████████████████   99.32 % 
-root                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.34 % 
-NemiK                    0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.27 % 
-vnstat-overview          0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.07 % 
+Unknown Project          2 hrs 3 mins        █████████████████████████   99.42 % 
+NemiK                    0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.46 % 
+vnstat-overview          0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.12 % 
 
 💻 Operating System: 
-Linux                    3 hrs 31 mins       █████████████████████████   100.00 % 
+Linux                    2 hrs 4 mins        █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -100,7 +99,7 @@ Shell                    1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/Ser4ph4/Ser4ph4/main/assets/bar_graph.png)
 
 
- Last Updated on 20/12/2026 21:51:19 UTC
+ Last Updated on 22/12/2026 00:55:02 UTC
 <!--END_SECTION:waka-->
 **"Building the future, one commit at a time"** 🚀
 </div>
