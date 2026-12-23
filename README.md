@@ -57,22 +57,21 @@ Sunday                   1100 commits        ████░░░░░░░�
 🕑︎ Time Zone: America/Sao_Paulo
 
 💬 Programming Languages: 
-CSS                      36 mins             ██████████████░░░░░░░░░░░   56.60 % 
-Other                    15 mins             ██████░░░░░░░░░░░░░░░░░░░   23.54 % 
-PHP                      8 mins              ███░░░░░░░░░░░░░░░░░░░░░░   13.38 % 
-YAML                     4 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   06.48 % 
+CSS                      8 mins              ████████████████░░░░░░░░░   63.88 % 
+Bash                     2 mins              █████░░░░░░░░░░░░░░░░░░░░   18.79 % 
+Other                    2 mins              ████░░░░░░░░░░░░░░░░░░░░░   16.53 % 
+YAML                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.80 % 
 
 🔥 Editors: 
-VS Code                  1 hr                ███████████████████████░░   93.52 % 
-Sublime Text             4 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   06.48 % 
+VS Code                  13 mins             █████████████████████████   99.20 % 
+Sublime Text             0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.80 % 
 
 🐱‍💻 Projects: 
-Unknown Project          56 mins             ██████████████████████░░░   86.37 % 
-chrome                   8 mins              ███░░░░░░░░░░░░░░░░░░░░░░   13.39 % 
-vnstat-overview          0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.24 % 
+chrome                   8 mins              ████████████████░░░░░░░░░   63.88 % 
+Unknown Project          4 mins              █████████░░░░░░░░░░░░░░░░   36.12 % 
 
 💻 Operating System: 
-Linux                    1 hr 4 mins         █████████████████████████   100.00 % 
+Linux                    13 mins             █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -98,7 +97,7 @@ Shell                    1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/Ser4ph4/Ser4ph4/main/assets/bar_graph.png)
 
 
- Last Updated on 22/12/2026 23:26:26 UTC
+ Last Updated on 23/12/2026 23:22:09 UTC
 <!--END_SECTION:waka-->
 **"Building the future, one commit at a time"** 🚀
 </div>
