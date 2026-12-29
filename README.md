@@ -57,19 +57,19 @@ Sunday                   1103 commits        ████░░░░░░░�
 🕑︎ Time Zone: America/Sao_Paulo
 
 💬 Programming Languages: 
-Other                    16 mins             █████░░░░░░░░░░░░░░░░░░░░   21.39 % 
-CSS                      13 mins             ████░░░░░░░░░░░░░░░░░░░░░   17.64 % 
-Python                   12 mins             ████░░░░░░░░░░░░░░░░░░░░░   16.98 % 
-HTML                     10 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.54 % 
-Bash                     10 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.34 % 
+Other                    16 mins             █████░░░░░░░░░░░░░░░░░░░░   21.34 % 
+CSS                      13 mins             ████░░░░░░░░░░░░░░░░░░░░░   17.62 % 
+Python                   12 mins             ████░░░░░░░░░░░░░░░░░░░░░   16.94 % 
+HTML                     10 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.51 % 
+Bash                     10 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.31 % 
 
 🔥 Editors: 
-VS Code                  1 hr 11 mins        ████████████████████████░   94.04 % 
-Sublime Text             4 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   05.96 % 
+VS Code                  1 hr 11 mins        ████████████████████████░   94.05 % 
+Sublime Text             4 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   05.95 % 
 
 🐱‍💻 Projects: 
-Unknown Project          1 hr 7 mins         ██████████████████████░░░   88.51 % 
-chrome                   8 mins              ███░░░░░░░░░░░░░░░░░░░░░░   11.49 % 
+Unknown Project          1 hr 7 mins         ██████████████████████░░░   88.54 % 
+chrome                   8 mins              ███░░░░░░░░░░░░░░░░░░░░░░   11.46 % 
 
 💻 Operating System: 
 Linux                    1 hr 15 mins        █████████████████████████   100.00 % 
@@ -98,7 +98,7 @@ Shell                    1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/Ser4ph4/Ser4ph4/main/assets/bar_graph.png)
 
 
- Last Updated on 27/12/2026 22:33:51 UTC
+ Last Updated on 29/12/2026 02:02:55 UTC
 <!--END_SECTION:waka-->
 **"Building the future, one commit at a time"** 🚀
 </div>
