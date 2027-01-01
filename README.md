@@ -33,21 +33,21 @@ Currently diving deep into cloud-native technologies, container orchestration, a
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                3663 commits        █████████████░░░░░░░░░░░░   51.10 % 
-🌆 Daytime                1720 commits        ██████░░░░░░░░░░░░░░░░░░░   24.00 % 
-🌃 Evening                1350 commits        █████░░░░░░░░░░░░░░░░░░░░   18.83 % 
-🌙 Night                  435 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   06.07 % 
+🌞 Morning                3703 commits        █████████████░░░░░░░░░░░░   51.36 % 
+🌆 Daytime                1720 commits        ██████░░░░░░░░░░░░░░░░░░░   23.86 % 
+🌃 Evening                1352 commits        █████░░░░░░░░░░░░░░░░░░░░   18.75 % 
+🌙 Night                  435 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   06.03 % 
 ```
 📅 **I'm Most Productive on Thursday** 
 
 ```text
-Monday                   886 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.36 % 
-Tuesday                  920 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.83 % 
-Wednesday                1070 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.93 % 
-Thursday                 1138 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.88 % 
-Friday                   1045 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.58 % 
-Saturday                 1006 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.03 % 
-Sunday                   1103 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.39 % 
+Monday                   886 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.29 % 
+Tuesday                  920 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.76 % 
+Wednesday                1070 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.84 % 
+Thursday                 1140 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.81 % 
+Friday                   1085 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.05 % 
+Saturday                 1006 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.95 % 
+Sunday                   1103 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.30 % 
 ```
 
 
@@ -57,21 +57,21 @@ Sunday                   1103 commits        ████░░░░░░░�
 🕑︎ Time Zone: America/Sao_Paulo
 
 💬 Programming Languages: 
-Python                   18 mins             ████████░░░░░░░░░░░░░░░░░   33.21 % 
-HTML                     10 mins             ████░░░░░░░░░░░░░░░░░░░░░   17.98 % 
-YAML                     7 mins              ███░░░░░░░░░░░░░░░░░░░░░░   12.35 % 
-Bash                     6 mins              ███░░░░░░░░░░░░░░░░░░░░░░   11.00 % 
-Text                     4 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   08.57 % 
+Python                   39 mins             ████████████████████░░░░░   81.18 % 
+Bash                     4 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   09.61 % 
+Other                    2 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   05.21 % 
+YAML                     1 min               █░░░░░░░░░░░░░░░░░░░░░░░░   03.68 % 
+CSS                      0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.31 % 
 
 🔥 Editors: 
-VS Code                  49 mins             ██████████████████████░░░   87.04 % 
-Sublime Text             7 mins              ███░░░░░░░░░░░░░░░░░░░░░░   12.96 % 
+VS Code                  46 mins             ████████████████████████░   94.11 % 
+Sublime Text             2 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   05.89 % 
 
 🐱‍💻 Projects: 
-Unknown Project          57 mins             █████████████████████████   100.00 % 
+Unknown Project          48 mins             █████████████████████████   100.00 % 
 
 💻 Operating System: 
-Linux                    57 mins             █████████████████████████   100.00 % 
+Linux                    48 mins             █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -97,7 +97,7 @@ Shell                    1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/Ser4ph4/Ser4ph4/main/assets/bar_graph.png)
 
 
- Last Updated on 31/12/2026 23:49:06 UTC
+ Last Updated on 01/01/2027 23:57:25 UTC
 <!--END_SECTION:waka-->
 **"Building the future, one commit at a time"** 🚀
 </div>
